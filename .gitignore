@@ -17,6 +17,7 @@
 local.properties
 .idea/
 *.iws
+*.xcuserstate
 
 # Ignore build files in buildSrc directory
 /buildSrc/build/
