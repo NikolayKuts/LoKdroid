@@ -27,6 +27,9 @@ jobs:
       - name: Gradle cache
         uses: gradle/actions/setup-gradle@v3
 
+      - name: Test publishing checks
+        run: ./gradlew -p build-logic test --no-daemon --stacktrace
+
       # We intentionally avoid Android SDK-dependent tasks to keep CI light and reliable.
       # This assembles the GitHub Pages-ready site and validates Dokka output for both library modules.
       - name: Verify documentation site

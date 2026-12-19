@@ -2,6 +2,11 @@
 
 ## Unreleased
 
+## 0.2.1-alpha
+
+### Fixed
+- Restore iOS publications for `lokdroid` and `lokdroid-domain`. Maven Central publishing checks iOS variant links and compiled libraries before staging the release.
+
 ## 0.2.0-alpha
 
 ### Added

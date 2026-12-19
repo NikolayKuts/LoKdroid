@@ -22,4 +22,5 @@ gradlePlugin {
 dependencies {
     implementation(libs.build.logic.vanniktech.maven.publish.plugin)
     implementation(libs.build.logic.dokka.plugin)
+    testImplementation(libs.junit)
 }
